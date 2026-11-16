@@ -1635,6 +1635,10 @@
 	url = korg:lindholm/alpha.git
 	fetch = +refs/heads/for-next:refs/remotes/alpha-magnus/for-next
 	tagOpt = --no-tags
+[remote "hexagon"]
+	url = korg:bcain/linux.git
+	fetch = +refs/heads/for-next:refs/remotes/hexagon/for-next
+	tagOpt = --no-tags
 [remote "rust-pin-init"]
 	url = gh:Rust-for-Linux/linux.git
 	fetch = +refs/heads/pin-init-next:refs/remotes/rust-pin-init/pin-init-next
