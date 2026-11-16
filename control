@@ -273,7 +273,7 @@ Shuah Khan <shuah@kernel.org>	git	cpupower	-	cpupower	no
 Chanwoo Choi <cw00.choi@samsung.com>	git	devfreq	-	devfreq-next	no
 Ulf Hansson <ulfh@kernel.org>	git	pmdomain	-	next	no
 Viresh Kumar <viresh.kumar@linaro.org>	git	opp	-	opp/linux-next	no
-Daniel Lezcano <daniel.lezcano@linaro.org>, Zhang Rui <rui.zhang@intel.com>	git	thermal	-	thermal/linux-next	no
+Daniel Lezcano <daniel.lezcano@kernel.org>, Zhang Rui <rui.zhang@intel.com>	git	thermal	-	thermal/linux-next	no
 Jason Gunthorpe <jgg@nvidia.com>, Leon Romanovsky <leonro@nvidia.com>	git	rdma	-	for-next	no
 David Miller <davem@davemloft.net>, Jakub Kicinski <kuba@kernel.org>, Paolo Abeni <pabeni@redhat.com>, Networking <netdev@vger.kernel.org>	git	net-next	-	main	no
 Kumar Kartikeya Dwivedi <memxor@gmail.com>, Eduard Zingerman <eddyz87@gmail.com>, Daniel Borkmann <daniel@iogearbox.net>, Alexei Starovoitov <ast@kernel.org>, Andrii Nakryiko <andrii@kernel.org>, bpf <bpf@vger.kernel.org>, Networking <netdev@vger.kernel.org>	git	bpf-next	-	for-next	no
@@ -337,7 +337,7 @@ Mark Brown <broonie@kernel.org>	git	spi	-	for-next	no
 Thomas Gleixner <tglx@kernel.org>, Ingo Molnar <mingo@kernel.org>, H. Peter Anvin <hpa@zytor.com>, Peter Zijlstra <peterz@infradead.org>	git	tip	-	master	no
 Mike Rapoport <rppt@kernel.org>, Andrew Morton <akpm@linux-foundation.org>, Pasha Tatashin <pasha.tatashin@soleen.com>, Pratyush Yadav <pratyush@kernel.org>	git	kexec	-	kexec-next	no
 Mike Rapoport <rppt@kernel.org>, Andrew Morton <akpm@linux-foundation.org>, Pasha Tatashin <pasha.tatashin@soleen.com>, Pratyush Yadav <pratyush@kernel.org>	git	liveupdate	-	next	no
-Daniel Lezcano <daniel.lezcano@linaro.org>	git	clockevents	-	timers/drivers/next	no
+Daniel Lezcano <daniel.lezcano@kernel.org>	git	clockevents	-	timers/drivers/next	no
 Mauro Carvalho Chehab <mchehab+samsung@kernel.org>, Borislav Petkov <bp@alien8.de>, Tony Luck <tony.luck@intel.com>	git	edac	-	edac-for-next	no
 Steven Rostedt <rostedt@goodmis.org>, Masami Hiramatsu <mhiramat@kernel.org>	git	ftrace	-	for-next	no
 Paul E. McKenney <paulmck@kernel.org>, Frederic Weisbecker <frederic@kernel.org>, Neeraj Upadhyay <neeraj.upadhyay@kernel.org>, Boqun Feng <boqun.feng@gmail.com>, Uladzislau Rezki <urezki@gmail.com>	git	rcu	-	next	no
