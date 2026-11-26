@@ -1849,6 +1849,10 @@
 	url = korg:ukleinek/linux.git
 	fetch = +refs/heads/device-id-rework:refs/remotes/device-id/device-id-rework
 	tagOpt = --no-tags
+[remote "agents"]
+	url = korg:sashal/linux.git
+	fetch = +refs/heads/agents:refs/remotes/agents/agents
+	tagOpt = --no-tags
 [remote "blum"]
 	url = korg:blum/linux.git
 	fetch = +refs/heads/for-next:refs/remotes/blum/for-next
