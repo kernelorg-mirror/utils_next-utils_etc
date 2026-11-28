@@ -162,7 +162,7 @@ Mike Rapoport <rppt@kernel.org>, Andrew Morton <akpm@linux-foundation.org>, Pash
 Rob Clark <robdclark@gmail.com>, Sean Paul <seanpaul@chromium.org>	git	drm-msm-fixes	-	msm-fixes	no
 Richard Weinberger <richard@nod.at>	git	uml-fixes	-	fixes	no
 Jason Gunthorpe <jgg@nvidia.com>, Saeed Mahameed <saeedm@nvidia.com>, Dave Jiang <dave.jiang@intel.com>	git	fwctl-fixes	-	for-rc	no
-Dan Williams <dan.j.williams@intel.com>, <sathyanarayanan.kuppuswamy@linux.intel.com>, <yilun.xu@intel.com>, <sameo@rivosinc.com>, <aik@amd.com>, <suzuki.poulose@arm.com>, <steven.price@arm.com>, <lukas@wunner.de>	git	devsec-tsm-fixes	-	fixes	no
+Jason Gunthorpe <jgg@nvidia.com>, <sathyanarayanan.kuppuswamy@linux.intel.com>, <yilun.xu@intel.com>, <sameo@rivosinc.com>, <aik@amd.com>, <suzuki.poulose@arm.com>, <steven.price@arm.com>, <lukas@wunner.de>	git	tsm-fixes	-	for-rc	no
 Alice Ryhl <aliceryhl@google.com>, Danilo Krummrich <dakr@kernel.org>	git	drm-rust-fixes	-	for-linux-next-fixes	no
 Drew Fustini <fustini@kernel.org>, Joel Stanley <joel@jms.id.au>	git	tenstorrent-dt-fixes	-	tenstorrent-dt-fixes	no
 David Heidelberg <david@ixit.cz>	git	nfc-fixes	-	for-linus	no
@@ -434,7 +434,7 @@ Marco Elver <elver@google.com>	git	kcsan	-	next	no
 Eric Biggers <ebiggers@kernel.org>	git	crc	-	crc-next	no
 David Howells <dhowells@redhat.com>	git	keys-next	-	keys-next	no
 Jason Gunthorpe <jgg@nvidia.com>, Saeed Mahameed <saeedm@nvidia.com>, Dave Jiang <dave.jiang@intel.com>	git	fwctl	-	for-next	no
-Dan Williams <dan.j.williams@intel.com>, <sathyanarayanan.kuppuswamy@linux.intel.com>, <yilun.xu@intel.com>, <sameo@rivosinc.com>, <aik@amd.com>, <suzuki.poulose@arm.com>, <steven.price@arm.com>, <lukas@wunner.de>	git	devsec-tsm	-	next	no
+Jason Gunthorpe <jgg@nvidia.com>, <sathyanarayanan.kuppuswamy@linux.intel.com>, <yilun.xu@intel.com>, <sameo@rivosinc.com>, <aik@amd.com>, <suzuki.poulose@arm.com>, <steven.price@arm.com>, <lukas@wunner.de>	git	tsm	-	for-next	no
 Wei Xu <xuwei5@hisilicon.com>	git	hisilicon	-	for-next	no
 Uwe Kleine-König <u.kleine-koenig@baylibre.com>	git	device-id	-	device-id-rework	no
 Frederic Weisbecker <frederic@kernel.org>	git	kthread	-	for-next	no

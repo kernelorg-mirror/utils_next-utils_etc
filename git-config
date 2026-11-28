@@ -1683,13 +1683,13 @@
 	url = korg:da.gomez/linux.git
 	fetch = +refs/heads/rxarray-next:refs/remotes/rxarray/rxarray-next
 	tagOpt = --no-tags
-[remote "devsec-tsm-fixes"]
-	url = korg:devsec/tsm.git
+[remote "tsm-fixes"]
+	url = korg:tsm/linux.git
 	tagOpt = --no-tags
-	fetch = +refs/heads/fixes:refs/remotes/devsec-tsm-fixes/fixes
-[remote "devsec-tsm"]
-	url = korg:devsec/tsm.git
-	fetch = +refs/heads/next:refs/remotes/devsec-tsm/next
+	fetch = +refs/heads/for-rc:refs/remotes/tsm-fixes/for-rc
+[remote "tsm"]
+	url = korg:tsm/linux.git
+	fetch = +refs/heads/for-next:refs/remotes/tsm/for-next
 	tagOpt = --no-tags
 [remote "iwlwifi"]
 	url = korg:iwlwifi/iwlwifi-next.git
