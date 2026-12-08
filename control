@@ -175,6 +175,7 @@ Joel Fernandes <joelagnelf@nvidia.com>, Alexandre Courbot <acourbot@nvidia.com>	
 Danilo Krummrich <dakr@kernel.org>	git	rust-alloc	-	alloc-next	no
 Danilo Krummrich <dakr@kernel.org>	git	rust-io	-	io-next	no
 Benno Lossin <lossin@kernel.org>	git	rust-pin-init	-	pin-init-next	no
+Alexandre Courbot <acourbot@nvidia.com>	git	rust-num	-	num-next	no
 Andreas Hindborg <a.hindborg@kernel.org>	git	rust-timekeeping	-	timekeeping-next	no
 Andreas Hindborg <a.hindborg@kernel.org>	git	rust-xarray	-	xarray-next	no
 Daniel Gomez <da.gomez@kernel.org	git	rxarray	-	rxarray-next	no

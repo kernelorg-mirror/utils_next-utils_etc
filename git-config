@@ -1176,6 +1176,10 @@
 	url = gh:Rust-for-Linux/linux.git
 	fetch = +refs/heads/interop-next:refs/remotes/rust-interop/interop-next
 	tagopt = --no-tags
+[remote "rust-num"]
+	url = gh:Rust-for-Linux/linux.git
+	fetch = +refs/heads/num-next:refs/remotes/rust-num/num-next
+	tagopt = --no-tags
 [remote "ksmbd"]
 	#url = gh:smfrench/smb3-kernel.git
 	url = korg:linkinjeon/smb.git
