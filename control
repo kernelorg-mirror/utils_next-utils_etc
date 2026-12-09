@@ -303,7 +303,6 @@ Simona Vetter <simona.vetter@ffwll.ch>, Jani Nikula <jani.nikula@linux.intel.com
 Rob Clark <robdclark@gmail.com>, Sean Paul <seanpaul@chromium.org>	git	drm-msm	-	msm-next	no
 Dmitry Baryshkov <lumag@kernel.org>	git	drm-msm-lumag	-	msm-next-lumag	no
 Thomas Hellström <thomas.hellstrom@linux.intel.com>, DRM XE List <intel-xe@lists.freedesktop.org>	git	drm-xe	-	drm-xe-next	no
-Alice Ryhl <aliceryhl@google.com>, Danilo Krummrich <dakr@kernel.org>	git	drm-rust	-	for-linux-next	no
 Danilo Krummrich <dakr@kernel.org>	git	drm-nova	-	nova-next	no
 Lucas Stach <l.stach@pengutronix.de>	git	etnaviv	-	etnaviv/next	no
 Helge Deller <deller@gmx.de>	git	fbdev	-	for-next	no
