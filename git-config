@@ -192,6 +192,10 @@
 	url = gfo:drm/kernel.git
 	fetch = +refs/heads/drm-next:refs/remotes/drm/drm-next
 	tagopt = --no-tags
+[remote "drm-tip"]
+	url = gfo:drm/tip.git
+	fetch = +refs/heads/drm-for-linux-next:refs/remotes/drm-tip/drm-for-linux-next
+	tagopt = --no-tags
 [remote "regulator"]
 	url = korg:broonie/regulator.git
 	tagopt = --no-tags
