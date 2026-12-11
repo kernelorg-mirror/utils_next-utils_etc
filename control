@@ -294,7 +294,6 @@ Miquel Raynal <miquel.raynal@bootlin.com>, Boris Brezillon <boris.brezillon@coll
 Tudor Ambarus <Tudor.Ambarus@microchip.com>, Vignesh Raghavendra <vigneshr@ti.com>	git	spi-nor	-	spi-nor/next	no
 Herbert Xu <herbert@gondor.apana.org.au>, Linux Crypto List <linux-crypto@vger.kernel.org>	git	crypto	-	master	no
 Eric Biggers <ebiggers@kernel.org>, Jason A. Donenfeld <Jason@zx2c4.com>, Ard Biesheuvel <ardb@kernel.org>, Linux Crypto List <linux-crypto@vger.kernel.org>	git	libcrypto	-	libcrypto-next	no
-Dave Airlie <airlied@redhat.com>, DRI <dri-devel@lists.freedesktop.org>	git	drm	-	drm-next	no
 Danilo Krummrich <dakr@kernel.org>, Dave Airlie <airlied@redhat.com>, DRI <dri-devel@lists.freedesktop.org>	git	drm-tip	-	drm-for-linux-next	no
 Inki Dae <daeinki@gmail.com>	git	drm-exynos	-	for-linux-next	no
 Simona Vetter <simona.vetter@ffwll.ch>, Intel Graphics <intel-gfx@lists.freedesktop.org>, DRI <dri-devel@lists.freedesktop.org>	git	drm-misc	-	for-linux-next	no
